@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.venv*/
+*.db
+*.log
+# Everything the bot writes while running (member data, balances, settings)
+*.json
