@@ -1,0 +1,8 @@
+discord.py==2.7.1
+aiohttp>=3.9
+python-dotenv>=1.0
+colorama>=0.4
+psutil>=5.9
+Pillow>=11.0
+easy-pil>=0.4
+google-genai>=1.0
